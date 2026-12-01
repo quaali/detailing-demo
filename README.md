@@ -77,3 +77,7 @@ APEX Detail — вымышленный бренд. Цены иллюстрати
 ## Публикация
 
 GitHub Pages: Settings → Pages → Deploy from a branch → `main` → `/ (root)`.
+
+## Изображения без номерных табличек
+
+В сравнении кузова используются `assets/garage-gle-63-before-no-plate.webp` и `assets/garage-gle-63-after-no-plate.webp`. На обоих кадрах встроенным ImageGen убраны номерные таблички, рамки и крепления. Решётка и бампер восстановлены, загрязнения кадра «до» сохранены. Исходные версии остаются в репозитории. Полные промпты: `assets/gle-no-plate-prompts.txt`.

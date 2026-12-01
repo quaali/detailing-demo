@@ -1,0 +1,9 @@
+Edits: built-in ImageGen, precise-object-edit, 2026-12-01.
+
+AFTER
+Edit target: garage-gle-63-after.webp. Remove only the front license plate, black holder/frame and mounting platform around x=275..475,y=575..660. Restore natural factory black bumper and matching honeycomb grille. No plate bracket, screws, holes or blank rectangle. Keep full 1536x1024 composition, camera, garage, clean paint, reflections and every other detail as close to the source as possible. Return the complete original landscape frame without text or UI.
+
+BEFORE
+Edit target: garage-gle-63-before.webp. Supporting reference: the plate-free AFTER edit. Remove only the front plate, frame, bracket and mounting platform and reconstruct the same factory grille geometry as the reference. Preserve the dirty paint, dust, streaks and swirls of the BEFORE image. Keep the full 1536x1024 composition and the same camera, car outline, wheels, garage, tools, lighting and floor. Only the small plate region should change. No cleaning, blank panel, bracket, screws, holes, crop, diptych, text or UI.
+
+Final assets are encoded as WebP quality 90. No drawn mask, clone patch or CSS overlay is used.
